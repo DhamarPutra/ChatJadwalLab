@@ -1,3 +1,3 @@
-WIB: Friday, 01 January 2027 01.28.09 UTC
-WITA: Friday, 01 January 2027 02.28.09 UTC
-WIT: Friday, 01 January 2027 03.28.09 UTC
+WIB: Friday, 01 January 2027 07.03.13 UTC
+WITA: Friday, 01 January 2027 08.03.13 UTC
+WIT: Friday, 01 January 2027 09.03.13 UTC
